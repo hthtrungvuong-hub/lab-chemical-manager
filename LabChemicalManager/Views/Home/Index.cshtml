@@ -1,0 +1,64 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1 class="mb-4">Dashboard</h1>
+
+<div class="row mb-4">
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h6 class="text-muted">Tổng Hóa Chất</h6>
+                        <h3 class="text-primary">@ViewData["TotalChemicals"]</h3>
+                    </div>
+                    <i class="bi bi-flask text-primary fs-1" style="opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h6 class="text-muted">Hết Hạn</h6>
+                        <h3 class="text-danger">@ViewData["ExpiredChemicals"]</h3>
+                    </div>
+                    <i class="bi bi-exclamation-triangle text-danger fs-1" style="opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h6 class="text-muted">Sắp Hết Hạn (30 ngày)</h6>
+                        <h3 class="text-warning">@ViewData["ExpiringChemicals"]</h3>
+                    </div>
+                    <i class="bi bi-clock text-warning fs-1" style="opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-start">
+                    <div>
+                        <h6 class="text-muted">Tồn Kho Thấp</h6>
+                        <h3 class="text-info">@ViewData["LowStockChemicals"]</h3>
+                    </div>
+                    <i class="bi bi-graph-down text-info fs-1" style="opacity: 0.3;"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="alert alert-info" role="alert">
+    <i class="bi bi-info-circle"></i> Chào mừng đến hệ thống quản lý hóa chất phòng Lab!
+</div>
